@@ -457,7 +457,7 @@ body.editando #btnEditar{display:none}
 {
  "jornada": {
   "titulo": "Jornada Mecánica",
-  "lugar": "Río Cuarto",
+  "lugar": "Roberto Mouras de La Plata",
   "anio": "2026",
   "rotulo": "Evaluación"
  },
@@ -567,6 +567,39 @@ body.editando #btnEditar{display:none}
    "bajada": "Geometría del tren rodante, dirección y comportamiento dinámico",
    "preguntas": [
     {
+     "tema": "Bump steer",
+     "pregunta": "¿De qué depende tener un bump steer correcto en mi auto de carrera?",
+     "opciones": [
+      "De la geometría de dirección.",
+      "De la geometría de suspensión.",
+      "De la conjugación de ambas anteriores."
+     ],
+     "correcta": 2,
+     "porque": "El bump steer es el cambio de convergencia que aparece cuando la rueda sube y baja sin que el piloto toque el volante. Depende de dónde quede la rótula de la barra de dirección respecto de los puntos de la suspensión: si esa rótula no acompaña el arco que describe la parrilla, la rueda se dirige sola. Por eso no se corrige mirando la dirección aislada ni la suspensión aislada. De ninguna manera el sistema de dirección es independiente del de suspensión: todo lo que ocurre en la dirección viene de lo que ocurrió antes en la suspensión si se trata de movimientos verticales, o de la decisión del piloto si son angulares."
+    },
+    {
+     "tema": "Exceso de comba",
+     "pregunta": "¿Qué parámetros me definen si estoy con un exceso de comba delantera?",
+     "opciones": [
+      "Si no me levanta las libras adecuadas.",
+      "Si presenta un gradiente de temperatura importante entre el interior y el exterior de la cubierta.",
+      "Si el auto tiene un exceso de subvirancia (barrida de trompa)."
+     ],
+     "correcta": 1,
+     "porque": "Con exceso de comba, la parte interior de la cubierta apoya más que el resto: es la zona que más se solicita, al sacrificio del grip. Queda con menos superficie de apoyo para resistir la misma carga lateral, y por eso el pico de temperatura del hombro interior se va muy arriba. Ese gradiente entre interior y exterior es la huella que deja el exceso de comba, y se lee con el pirómetro cruzando los tres puntos de la banda de rodamiento. Las libras y la subvirancia se te pueden mover por muchas otras causas, así que no alcanzan para definir la comba."
+    },
+    {
+     "tema": "Comba y tracción",
+     "pregunta": "Se baja tu piloto y te dice que el auto está falto de tracción. ¿Qué harías con la comba trasera?",
+     "opciones": [
+      "Del valor que tengo actualmente, le daría más comba.",
+      "Del valor que tengo actualmente, le daría menos comba.",
+      "La dejaría tal cual y modificaría algún otro parámetro."
+     ],
+     "correcta": 1,
+     "porque": "Sacándole comba, la cubierta apoya más plana sobre el asfalto y la huella de contacto se agranda. A la hora de traccionar eso siempre es un beneficio: más superficie de caucho contra el pavimento es más capacidad de pasar el esfuerzo al piso. La comba se pone para ganar apoyo cuando la rueda trabaja de costado en la curva, pero si el piloto se baja diciendo que le falta tracción, la comba trasera de más te está jugando en contra."
+    },
+    {
      "tema": "Tren delantero",
      "pregunta": "Según la geometría de suspensión, al frenar un TC, ¿qué pasa con la comba delantera?",
      "opciones": [
@@ -606,6 +639,17 @@ body.editando #btnEditar{display:none}
    "bajada": "Caja de velocidades, relaciones y diferencial autoblocante",
    "preguntas": [
     {
+     "tema": "Relación final",
+     "pregunta": "Dado que en el Turismo Carretera las relaciones de caja son fijas (no las puedo variar), ¿de qué manera adapto la necesidad de mi auto a cada pista?",
+     "opciones": [
+      "Modificando el mapa del motor, perdiendo o ganando potencia, para lograr las prestaciones necesarias.",
+      "A través de las distintas dimensiones del neumático, o utilizando neumáticos diferentes.",
+      "Modificando la relación del diferencial."
+     ],
+     "correcta": 2,
+     "porque": "Es el único elemento variable que el reglamento técnico de la categoría nos deja libre. Las relaciones de caja están fijas y el neumático es único y de dimensión reglamentada, así que ninguno de los dos sirve para adaptar el auto. Queda la relación del diferencial — corona y piñón — que es la que acomoda todo el escalonamiento de la caja a la velocidad máxima y al tipo de curvas de ese circuito."
+    },
+    {
      "tema": "Autoblocante de rampa",
      "pregunta": "En un autoblocante de rampa, si achico el ángulo de la rampa, ¿qué pasa con el bloqueo?",
      "opciones": [
@@ -615,17 +659,6 @@ body.editando #btnEditar{display:none}
      ],
      "correcta": 0,
      "porque": "La rampa convierte el par que entra al diferencial en empuje axial sobre el paquete de discos. Cuanto más cerrado el ángulo, más componente axial se genera con el mismo par, y más fuerza aprieta los discos: más bloqueo. Ángulo abierto, menos bloqueo."
-    },
-    {
-     "tema": "Relaciones",
-     "pregunta": "Con las RPM y las relaciones de caja limitadas por reglamento, ¿con qué modifico la velocidad final?",
-     "opciones": [
-      "Con el ángulo del alerón.",
-      "Con la relación final o el diámetro de las cubiertas.",
-      "Con la carga en el tren delantero."
-     ],
-     "correcta": 1,
-     "porque": "Si el reglamento te fija las vueltas máximas y las relaciones de caja, lo único que queda para mover la velocidad final es lo que está después de la caja: la relación del diferencial, o el diámetro de la cubierta, que cambia el desarrollo sin tocar un solo engranaje."
     },
     {
      "tema": "Diente de sierra",
@@ -644,6 +677,17 @@ body.editando #btnEditar{display:none}
    "tema": "Aerodinámica",
    "bajada": "De dónde sale la carga: alerón, spoiler, splitter y piso",
    "preguntas": [
+    {
+     "tema": "Perfil alar",
+     "pregunta": "En un perfil alar colocado en un auto de TC (alerón), ¿dónde tengo mayor velocidad del aire?",
+     "opciones": [
+      "En la parte superior, en lo que llamamos el intradós.",
+      "En la parte inferior, en lo que llamamos el extradós.",
+      "En el borde de ataque o en el borde de fuga."
+     ],
+     "correcta": 1,
+     "porque": "En un perfil invertido como el alerón de un auto de carrera, el desarrollo longitudinal de la cara inferior — el extradós — es más largo que el de la cara superior. El aire que pasa por ahí tiene que recorrer más camino, va más rápido y por lo tanto queda con menor presión. Arriba, sobre el intradós, el aire va más lento y con mayor presión. Esa diferencia de presiones entre las dos caras es la que empuja el perfil hacia abajo: de ahí sale la carga aerodinámica."
+    },
     {
      "tema": "Alerón y spoiler",
      "pregunta": "¿Cuál es la diferencia entre un alerón y un spoiler trasero, o deflector de aire?",
